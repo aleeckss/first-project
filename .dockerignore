@@ -1,0 +1,7 @@
+.git
+.gradle
+build
+.idea
+.claude
+graphify-out
+*.md
